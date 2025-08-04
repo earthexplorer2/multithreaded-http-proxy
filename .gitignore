@@ -1,0 +1,14 @@
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Executables (add your specific one)
+proxy_server_with_thread_pool
+
+# macOS specific
+.DS_Store
+*.dSYM/
+
+# VSCode settings
+.vscode/
